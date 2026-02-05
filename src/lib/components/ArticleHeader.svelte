@@ -75,7 +75,7 @@
     font-weight: 700;
     line-height: 1.15;
     margin-bottom: var(--spacing-sm);
-    color: var(--color-dark);
+    color: #2E3191;
   }
 
   .meta {
