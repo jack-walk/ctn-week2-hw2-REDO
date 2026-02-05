@@ -38,7 +38,7 @@
 
   <!-- Lead Image: Animated gif of students at the journalism school -->
   <ImageWithCaption
-    src="/hiv-test.jpeg"
+    src="/hiv-test.jpg"
     alt="An HIV self-test."
     caption="An HIV self-test."
     credit="Jack Walker/NYCity News Service"
