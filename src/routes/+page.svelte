@@ -9,13 +9,13 @@
   import RelatedLinks from '$lib/components/RelatedLinks.svelte';
 
   // Article metadata
-  let headline = 'HIV prevention cuts could worsen health outcomes in East New York, experts warn.';
+  let headline = 'HIV prevention cuts could worsen health outcomes in East New York, experts warn';
   let byline = 'Jack Walker/NYCity News Service';
   let pubDate = '2025-12-17';
 
   // Related stories
   const relatedStories = [
-    { headline: 'Inside an East New York warehouse, LGBTQ nightlife workers find support.'},
+    { headline: 'Inside an East New York warehouse, LGBTQ nightlife workers find support'},
     { headline: 'East Brooklynites face patchwork support system after sexual violence'},
   ];
 </script>
@@ -23,7 +23,7 @@
 <!-- This sets the page title in the browser tab -->
 <svelte:head>
   <title>{headline} | NYCity News Service</title>
-  <meta name="description" content="At the Craig Newmark Graduate School of Journalism at the City University of New York, change is in our DNA. That comes of being born in 2006, as the digital revolution was transforming our profession in ways none of us could have imagined." />
+  <meta name="description" content="An article about HIV prevention resource access." />
 </svelte:head>
 
 <!-- Your page content goes here -->
